@@ -47,6 +47,25 @@ body
     
 }
 
+.conteudo_aluno input[type=text]
+{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    font-size: 20px;
+}
+
+.conteudo_aluno input[type=submit]
+{
+    width: 150px;
+    padding: 10px;
+    background-color:rgb(212, 52, 100);
+    color: white;
+    font-size: 20px;
+    border: none;
+    
+}
+
 table, td, th
 {
     border: 1px rgb(212, 52, 100);
