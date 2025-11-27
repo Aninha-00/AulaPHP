@@ -1,36 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-<?php include "menu.php"
+    <?php include "menu.php" ?>
 
-<div class="conteudo">
+    <div class="conteudo">
 
-<h3> Consulta de Alunos</h3>
+        <h3>Consulta de Alunos</h3>
 
-<table> 
-    <tr>
-        <th>Código/th>
-        <th>Nome</th>
-        <th>cidade</th>
-        <th>estado</th>
-    </tr> 
+        <table>
 
-    <tr>
-        <th>1</th> 
-        <th>Ana laura</th> 
-        <th>São josé do rio pardo</th> 
-        <th>SP</th> 
-    <tr>
+            <tr>
+                <th>Código</th>
+                <th>Nome</th>
+                <th>Cidade</th>
+                <th>Estado</th>
+            </tr>
 
-        
+            <tr>
+                <td>1</td>
+                <td>Ana Francisca</td>
+                <td>São Jóse do Rio Pardo</td>
+                <td>SP</td>
+            </tr>
+
+        </table>
+
     
 </body>
 </html>
